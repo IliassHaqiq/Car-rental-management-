@@ -19,13 +19,3 @@ Créer la base:
 CREATE DATABASE gestionclient;
 ```
 
-Configurer `src/main/resources/hibernate.cfg.xml` (username/password).
-
-## Lancer
-```bash
-mvn -q clean compile
-mvn -q exec:java
-```
-
-## Notes
-- `hibernate.hbm2ddl.auto=update` crée/ajoute les colonnes automatiquement.
